@@ -150,5 +150,4 @@ function WordleGame({ solution, onNewGame }) {
     </main>
   )
 }
-
 export default App
